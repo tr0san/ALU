@@ -21,7 +21,6 @@ Design and verify an 8-bit Arithmetic Logic Unit (ALU) using Verilog HDL.
 
 - `alu.v` : ALU Design
 - `alu_tb.v` : Testbench
-- `alu_waveform.vcd` : Simulation Dump File
 - Waveform Screenshot
 
 ## Simulation
